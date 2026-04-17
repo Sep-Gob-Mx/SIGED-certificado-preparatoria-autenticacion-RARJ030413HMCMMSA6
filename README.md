@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RARJ030413HMCMMSA6
+RARJ030413HMCMMSA6
